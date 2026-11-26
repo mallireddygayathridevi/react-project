@@ -1,0 +1,107 @@
+.movie-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+
+
+}
+.movie-card{
+  background-color: #292929;
+  border: 1px solid white;
+  color: yellow;
+  border-radius: 10px;
+  border-color: white;
+  padding:20px;
+}
+.movie-card h2{
+  color: orange;
+}
+.movie-card button{
+  background-color: red;
+  border-radius: 15px;
+  border: 10px;
+  color: white; 
+}
+body{
+  background-color: black;
+  color: white;
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-family:'Times New Roman', Times, serif;
+}
+h2{
+  color: white;
+  text-align: center;
+  margin-top:30px;
+
+}
+.heading1{
+  color:white;
+  text-align: left;
+  margin-left: 40px;
+
+}
+.search-container{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  align-items:center;
+ width:100%;
+ margin-top: 60px;
+ 
+
+}
+.search-container input{
+  width: 300px;
+  padding: 12px 15px;
+  margin: 0;
+  outline:none;
+  background-color: grey;
+  color: white;
+  border-radius: 20px;
+  box-sizing:border-box;
+  border: 2px solid white;
+ 
+  font-size: 16px;
+ 
+  pointer-events:auto;
+  position:relative;
+  z-index:10;
+  
+}
+.search-container input:focus{
+  border-color: orange;
+}
+
+
+.search-container button{
+  padding: 12px 22px;
+  border: none;
+  border-radius:30px;
+  background-color:orange;
+  cursor: pointer;
+  font-size:16px;
+  color:black;
+  transition:0.3s;
+}
+.search-container button:hover{
+  background-color: black;
+  transform:scale(1.05);
+
+}
+.genre-container{
+  display:flex;
+  margin:40px;
+  justify-content:flex-end;
+}
+.genre-container select{
+  width:100px;
+  border: 1px solid black;
+  border-radius:25px;
+  color:black;
+  font-size:16px;
+  background-color: white;
+  cursor:pointer;
+  padding:12px 20px;
+}
