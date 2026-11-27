@@ -1,6 +1,6 @@
-import Moviecard from "./components/moviecard";
+import Moviecard from "../components/moviecard";
 import {useState} from "react";
-import "./App.css";
+import "../App.css";
 function Home(){
   const[search,setSearch]=useState("");
   const[genre,setGenre]=useState("All");
@@ -22,9 +22,9 @@ function Home(){
   });
   const sortedmovies=[...filteredmovies].sort((a,b)=>{
     if(sortorder === "high"){
-      return b.rating-a.rating;
+      return Number(b.rating) - Number(a.rating);
     }else{
-      return a.rating-b.rating;
+      return Number(a.rating)- Number(b.rating);
     }
   });
 const handlefavourites=(movie)=>{
@@ -69,7 +69,6 @@ const removeFavourite=(id)=>{
       <select
       value={sortorder}
       onChange={(e)=>setSortorder(e.target.value)} >
-      <option value ="All">All</option>
       <option value="high">High to Low</option>
       <option value="low">Low to High</option>
     </select>
@@ -110,10 +109,10 @@ const removeFavourite=(id)=>{
       <h2>My Favourites</h2>
       {favourite.map((movie)=>(
         <div key={movie.id} >
-          <p>title={movie.title}</p>
-          <p>genre={movie.genre}</p>
-          <p>year={movie.year}</p>
-          <p>rating={movie.rating}</p>
+          <p>Title={movie.title}</p>
+          <p>Genre={movie.genre}</p>
+          <p>Year={movie.year}</p>
+          <p>Rating={movie.rating}</p>
           <button onClick={()=>removeFavourite(movie.id)}>
             Remove from favourites
           </button>

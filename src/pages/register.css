@@ -1,0 +1,146 @@
+/* Main Registration Page */
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #141414;
+  padding: 20px;
+}
+
+/* Registration Form */
+.register-form {
+  width: 500px;
+  max-width: 100%;
+  padding: 35px;
+  background-color: #222;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Registration Heading */
+.register-form h2 {
+  color: red;
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* Input Group */
+.register-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels */
+.register-input-group label {
+  color: white;
+  font-size: 14px;
+}
+
+/* Input Fields */
+.register-input-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Input Focus Effect */
+.register-input-group input:focus {
+  border-color: #e50914;
+}
+
+/* Password Container */
+.password-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Password Input */
+.password-container input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+/* Eye Icon Button */
+.eye-button {
+  position: absolute;
+  right: 10px;
+  background-color: transparent;
+  color: #aaa   ;
+  border: none   ;
+  padding: 5px   ;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eye-button:hover {
+  color: white   ;
+}
+
+/* Register Button */
+.register-form button[type="submit"] {
+  padding: 12px;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Register Button Hover */
+.register-form button[type="submit"]:hover {
+  background-color: #b20710;
+}
+
+/* Error and Success Messages */
+.register-form .error-message {
+  color: #ff4d4d;
+  text-align: center;
+  font-size: 14px;
+}
+
+.register-form .success-message {
+  color: #4caf50;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Login Link Paragraph */
+.register-form p {
+  color: white;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Login Link */
+.register-form a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+.register-form a:hover {
+  text-decoration: underline;
+}
+
+/* Smaller Screens */
+@media (max-width: 480px) {
+  .register-form {
+    width: 100%;
+    padding: 25px;
+  }
+}
